@@ -1,0 +1,2 @@
+# mynewcomic
+mynewcomic
